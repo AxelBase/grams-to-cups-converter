@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grams-to-cups-converter.vercel.app/sitemap.xml

@@ -1,0 +1,52 @@
+/* app.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --brand-main: #BEBD7F;
+    --brand-dark: #A5A46A;
+    --brand-light: #F2F1E6;
+    --brand-text: #4A4A32;
+    --transition-bubbly: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--brand-light);
+    color: var(--brand-text);
+    overflow-x: hidden;
+}
+
+/* Smooth Bubbly Card */
+.card {
+    background: white;
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(190, 189, 127, 0.2);
+    transition: var(--transition-bubbly);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Bubbly Inputs */
+.form-control, .form-select {
+    border-radius: 15px;
+    border: 2px solid var(--brand-light);
+    padding: 12px 20px;
+    transition: var(--transition-bubbly);
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--brand-main);
+    box-shadow: 0 0 0 4px rgba(190, 189, 127, 0.25);
+    outline: none;
+}
+
+.input-group-text {
+    background-color: var(--brand-main);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    margin-left: 5px;
+}
